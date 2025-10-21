@@ -1,0 +1,73 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #b3e5fc, #0288d1);
+  color: #033649;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #01579b;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.welcome, .profil, .gallery, .kontak {
+  text-align: center;
+  margin: 30px;
+}
+
+.profil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profil-foto {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery .foto {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 10px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #01579b;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 40px;
+}
